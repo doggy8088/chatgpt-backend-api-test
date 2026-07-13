@@ -1,0 +1,18 @@
+{
+  "label": "cli-smoke-1000-v2",
+  "model": "gpt-5.6-luna",
+  "return_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 9.544,
+  "repeat_count": 1000,
+  "prompt_utf8_bytes": 2037,
+  "usage": {
+    "input_tokens": 13130,
+    "cached_input_tokens": 7936,
+    "output_tokens": 5,
+    "reasoning_output_tokens": 0
+  },
+  "errors": [],
+  "stderr_tail": "",
+  "secrets_persisted_under_test_data": false
+}

@@ -1,0 +1,24 @@
+{
+  "label": "cli-needle-repeat-300000",
+  "model": "gpt-5.6-luna",
+  "return_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 11.39,
+  "repeat_count": 300000,
+  "mode": "needle",
+  "expected_output": "NEEDLE-7F3A91C2-9540077fc6eb7679",
+  "agent_messages": [
+    "NEEDLE-7F3A91C2-9540077fc6eb7679"
+  ],
+  "output_matches": true,
+  "prompt_utf8_bytes": 600113,
+  "usage": {
+    "input_tokens": 312173,
+    "cached_input_tokens": 7936,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  },
+  "errors": [],
+  "stderr_tail": "",
+  "secrets_persisted_under_test_data": false
+}

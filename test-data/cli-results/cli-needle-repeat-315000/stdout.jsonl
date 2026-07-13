@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"019f5c38-c75a-7141-a2a4-09de01c62c2b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"NEEDLE-7F3A91C2-7262a0a2fd3d0070"}}
+{"type":"turn.completed","usage":{"input_tokens":327181,"cached_input_tokens":7936,"output_tokens":39,"reasoning_output_tokens":10}}

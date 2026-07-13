@@ -1,0 +1,32 @@
+{
+  "command": [
+    "codex",
+    "exec",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--json",
+    "--model",
+    "gpt-5.6-luna",
+    "--sandbox",
+    "read-only",
+    "--config",
+    "approval_policy=\"never\"",
+    "--config",
+    "model_reasoning_effort=\"low\"",
+    "--config",
+    "base_instructions=\"Follow the final user instruction exactly. Do not use tools.\"",
+    "--config",
+    "developer_instructions=\"This is a context-window boundary test.\"",
+    "-"
+  ],
+  "model": "gpt-5.6-luna",
+  "repeat_count": 310000,
+  "prompt_utf8_bytes": 620113,
+  "prompt_sha256": "2811a4ed64ba07f3ae0f47c618d2418ff36da07f88ec5aad49d06391a0c045a6",
+  "mode": "needle",
+  "expected_output": "NEEDLE-7F3A91C2-a2e6da9a48e44a23",
+  "auth_source": "/Users/will/.codex/auth.json",
+  "auth_copied_only_to_ephemeral_temp_dir": true
+}

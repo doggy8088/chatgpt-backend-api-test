@@ -1,0 +1,18 @@
+{
+  "label": "cli-boundary-repeat-265000",
+  "model": "gpt-5.6-luna",
+  "return_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 10.815,
+  "repeat_count": 265000,
+  "prompt_utf8_bytes": 530037,
+  "usage": {
+    "input_tokens": 277135,
+    "cached_input_tokens": 8960,
+    "output_tokens": 5,
+    "reasoning_output_tokens": 0
+  },
+  "errors": [],
+  "stderr_tail": "",
+  "secrets_persisted_under_test_data": false
+}

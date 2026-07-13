@@ -1,0 +1,24 @@
+{
+  "label": "smoke-1000",
+  "model": "gpt-5.6-luna",
+  "endpoint": "https://chatgpt.com/backend-api/codex/responses",
+  "http_status": 404,
+  "elapsed_seconds": 0.452,
+  "repeat_count": 1000,
+  "prompt_utf8_bytes": 2016,
+  "request_utf8_bytes": 2425,
+  "request_sha256": "bcbe79d493a91bdcf891882b0dde7bf383fb24ecbe1a4bb795f592a962b533b4",
+  "response_utf8_bytes": 143,
+  "response_headers": {
+    "cf-ray": "a1a97bdc5b0049f7-TPE"
+  },
+  "usage": null,
+  "error": {
+    "message": "Model not found gpt-5.6-luna",
+    "type": "invalid_request_error",
+    "param": "model",
+    "code": null
+  },
+  "transport_error": null,
+  "secrets_persisted": false
+}

@@ -1,0 +1,28 @@
+{
+  "label": "cli-needle-repeat-500000",
+  "model": "gpt-5.6-luna",
+  "return_code": 1,
+  "timed_out": false,
+  "elapsed_seconds": 7.376,
+  "repeat_count": 500000,
+  "mode": "needle",
+  "expected_output": "NEEDLE-7F3A91C2-ee75ed8b12b9dcf6",
+  "agent_messages": [],
+  "output_matches": false,
+  "prompt_utf8_bytes": 1000113,
+  "usage": null,
+  "errors": [
+    {
+      "type": "error",
+      "message": "Codex ran out of room in the model's context window. Start a new thread or clear earlier history before retrying."
+    },
+    {
+      "type": "turn.failed",
+      "error": {
+        "message": "Codex ran out of room in the model's context window. Start a new thread or clear earlier history before retrying."
+      }
+    }
+  ],
+  "stderr_tail": "",
+  "secrets_persisted_under_test_data": false
+}

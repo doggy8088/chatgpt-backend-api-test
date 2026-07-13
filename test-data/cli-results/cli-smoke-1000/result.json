@@ -1,0 +1,13 @@
+{
+  "label": "cli-smoke-1000",
+  "model": "gpt-5.6-luna",
+  "return_code": 2,
+  "timed_out": false,
+  "elapsed_seconds": 0.025,
+  "repeat_count": 1000,
+  "prompt_utf8_bytes": 2037,
+  "usage": null,
+  "errors": [],
+  "stderr_tail": "error: unexpected argument '--ask-for-approval' found\n\n  tip: to pass '--ask-for-approval' as a value, use '-- --ask-for-approval'\n\nUsage: codex exec [OPTIONS] [PROMPT]\n       codex exec [OPTIONS] <COMMAND> [ARGS]\n\nFor more information, try '--help'.\n",
+  "secrets_persisted_under_test_data": false
+}
